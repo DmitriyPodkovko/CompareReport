@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+
+# Build artifacts
+build/
+dist/
+UBUNTU_dist/
+pyinstaller/
+
+# Data files
+*.xls
+*.xlsx
+*.csv
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
